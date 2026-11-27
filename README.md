@@ -1,105 +1,260 @@
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/mission-control.png">
-  <img src="assets/mission-control.gif" alt="Mission Control. An amber shipment route hands off to a cyan voice waveform." width="1280">
-</picture>
+<div align="center">
 
-# Divyanshu Dwivedi
-
-**Full-stack AI engineer · Lucknow, India**
-
-I build web products with explicit order states, scoped permissions, recovery paths, and AI agents that act on real data.
-
-[DispatchPro](#dispatchpro) · [ClientConnect](#clientconnect) · [Portfolio](https://www.divyanshu.engineer/) · [LinkedIn](https://www.linkedin.com/in/divyanshu-dwivedi-4963282b9/) · [Email](mailto:divyanshudwivedi1290@gmail.com)
-
-## Featured systems
-
-### DispatchPro
-
-**Logistics operations across customer, courier, and admin consoles.**
-
-[![DispatchPro shipping rate calculator with a completed sample quote and a breakdown of billable weight and surcharges](assets/dispatchpro.jpg)](https://dispatch-pro-wine.vercel.app/quote)
-
-The pricing engine quotes shipments by pincode, parcel dimensions, and billable weight. After booking, role-based transition rules and MongoDB transactions keep order state and history consistent. Race-safe assignment picks the least-loaded courier. One-time codes verify handoffs, and failed deliveries can be rescheduled or returned to origin.
-
-**Stack** · React 19 · Node.js / Express · MongoDB · Atlas Vector Search
-
-[Open DispatchPro](https://dispatch-pro-wine.vercel.app/) · [Try the rate calculator](https://dispatch-pro-wine.vercel.app/quote)
-
-<details>
-<summary>Inspect the order lifecycle</summary>
-
-```mermaid
-flowchart TD
-    created[Created] --> assigned[Courier assigned]
-    assigned --> transit[Picked up and in transit]
-    transit --> out[Out for delivery]
-    out --> delivered[Delivered with OTP]
-    out --> failed[Failed attempt]
-    failed --> reschedule[Reschedule when eligible]
-    failed --> return[Return to origin]
+```
+██████╗ ██╗██╗   ██╗██╗   ██╗ █████╗ ███╗   ██╗███████╗██╗  ██╗██╗   ██╗
+██╔══██╗██║██║   ██║╚██╗ ██╔╝██╔══██╗████╗  ██║██╔════╝██║  ██║██║   ██║
+██║  ██║██║██║   ██║ ╚████╔╝ ███████║██╔██╗ ██║███████╗███████║██║   ██║
+██║  ██║██║╚██╗ ██╔╝  ╚██╔╝  ██╔══██║██║╚██╗██║╚════██║██╔══██║██║   ██║
+██████╔╝██║ ╚████╔╝    ██║   ██║  ██║██║ ╚████║███████║██║  ██║╚██████╔╝
+╚═════╝ ╚═╝  ╚═══╝     ╚═╝   ╚═╝  ╚═╝╚═╝  ╚═══╝╚══════╝╚═╝  ╚═╝ ╚═════╝
 ```
 
-The assistant combines curated FAQs with role-scoped live tools for tracking, pricing, and rescheduling.
+### `{ building things that actually work }` · `[ shipping · learning · iterating ]`
 
-</details>
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-divyanshu.engineer-000000?style=for-the-badge&logoColor=white)](https://www.divyanshu.engineer/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/divyanshu-dwivedi-4963282b9/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/divyanshu12-fullstack)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:divyanshudwivedi1290@gmail.com)
 
-### ClientConnect
+</div>
 
-**A multilingual voice assistant for project enquiries, bookings, and support.**
+---
 
-[![ClientConnect browser voice console on the AsterByte demo site, showing language options and consent before starting a conversation](assets/clientconnect.jpg)](https://asterbyte.divyanshu.engineer/demo)
+<img align="right" alt="Coding" width="380" src="https://raw.githubusercontent.com/gist/patevs/b007a0e98fb216438d4cbf559fac4166/raw/88f20c9d749d756be63f22b09f3c4ac570bc5101/programming.gif"/>
 
-The agent retrieves answers from **7 approved company documents** and uses **6 tool workflows** to handle enquiries, check and reserve consultation slots, and manage support tickets. Customer actions are gated by consent and access rules. The app records actions, sends follow-up emails, and has **50+ automated tests**.
+## `> whoami`
 
-**Stack** · React · Node.js / Express · Supabase · Bolna · Sarvam · Gemini
+```yaml
+name: Divyanshu Dwivedi
+role: Full Stack Developer (Next.js/React · Node · FastAPI)
+location: Lucknow, India 🇮🇳
+university: VIT Bhopal | CSE | 2023–2027
+cgpa: 9.03 / 10.00
+status: Actively seeking fresher roles — full stack & backend
+currently_building:
+  - Multi-agent content platforms with CrewAI
+  - Privacy-first browser extensions with on-device inference
+  - GitHub analytics tooling with deterministic scoring
+superpower: End-to-end solo execution — design → dev → deploy
+philosophy: "Ship it. Learn from it. Do it better."
+```
 
-[Open the project walkthrough](https://asterbyte.divyanshu.engineer/demo) · [Open the voice interface](https://asterbyte.divyanshu.engineer/#conversation)
+<br clear="right"/>
 
-## More builds
+---
 
-### Draftly
+## `> cat tech_stack.json`
 
-Four CrewAI agents research, write, check brand rules, and prepare visual direction for LinkedIn and X drafts. FastAPI streams generation progress while a review screen shows the policy verdict and lets the user send the draft back or approve it for publishing. Built solo for the **Economic Times Hackathon 2026**, where it placed in the **Top 100**.
+<div align="center">
 
-[![Draftly hackathon demo showing the approval workspace, a rejected compliance verdict, channel copy, and a visual-direction panel](assets/draftly.jpg)](https://enterprise-content-ai.vercel.app/)
+### ◈ Languages
 
-**Stack** · Next.js 16 · FastAPI · CrewAI · PostgreSQL · OpenRouter
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
-[Open Draftly](https://enterprise-content-ai.vercel.app/) · [View source](https://github.com/divyanshu12-fullstack/enterprise-content-ai)
+### ◈ Frontend
 
-### FormPilot
+![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-A local-first Chrome extension for repetitive applications. Its heuristic cascade handles roughly **85% of standard fields locally**. For ambiguous questions, the extension lets users request AI help field by field and saves corrections for the next form.
+### ◈ Backend
 
-**Stack** · Chrome Manifest V3 · FastAPI · SQLite · OpenRouter
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![RESTful APIs](https://img.shields.io/badge/RESTful_APIs-005571?style=flat-square&logo=fastapi&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
 
-[View source and installation guide](https://github.com/divyanshu12-fullstack/FormPilot#readme)
+### ◈ AI / Agentic
 
-### AI Call Analyzer
+![CrewAI](https://img.shields.io/badge/CrewAI-FF4B4B?style=flat-square&logo=ai&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-4285F4?style=flat-square&logo=google&logoColor=white)
+![OpenRouter](https://img.shields.io/badge/OpenRouter-6E56CF?style=flat-square&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-000000?style=flat-square&logoColor=white)
 
-I built the web interface for a synthetic-speech detector backed by an SE-ResNet audio model. The project placed in the **Top 100 nationwide** at the HCL GUVI AI Impact Buildathon 2026.
+### ◈ Databases & DevOps
 
-[View the project repository](https://github.com/divyanshu12-fullstack/AI-Call-Analyzer)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-45ba4b?style=flat-square&logo=playwright&logoColor=white)
 
-## Experience
+</div>
 
-- **DekNek3D · Full-stack development intern** (Dec 2025–Mar 2026). Built two client-facing MERN applications, including a model-preview interface for an AI image-generation product.
-- **Data Science Club, VIT Bhopal · Software development core member** (Jan 2025–May 2026). Helped build the club platform for **500+ active users** and reduced load times by **40%** through code splitting and lazy loading.
-- **CertifyO · Technical trainer intern** (May–Jun 2025). Taught modern JavaScript and web APIs to **100+ students** through hands-on projects.
-- **GirlScript Summer of Code · Open-source contributor** (2024–2025). Contributed fixes and feature improvements.
+---
 
-<details>
-<summary>Toolkit, education, and achievements</summary>
+## `> ls -la ./projects`
 
-- **Interfaces** · TypeScript, React, Next.js, Tailwind CSS, Chrome extensions
-- **Services and data** · Python, FastAPI, Node.js, Express, PostgreSQL, MongoDB, Redis, Supabase
-- **AI systems** · Voice AI, document-grounded retrieval, tool calling, CrewAI, Gemini, OpenRouter
-- **Education** · B.Tech in Computer Science and Engineering, VIT Bhopal · 2023–2027 · **9.03/10 CGPA**
-- **Credentials** · Oracle Agentic AI Foundations Associate · NPTEL Marketing Analytics Elite, Top 1% · NPTEL Introduction to Machine Learning Elite
-- **Smart India Hackathon 2025** · Top 45 teams nationwide
+<table>
+<tr>
+<td width="50%">
 
-</details>
+### 🤖 Draftly — Enterprise Content AI
+`Next.js 16` `FastAPI` `CrewAI` `PostgreSQL` `Gemini`
 
-## Contact
+Multi-agent platform automating policy-aware marketing content generation across Twitter and LinkedIn. Built solo in 48 hours for ET Hackathon 2026.
 
-I’m open to full-stack, backend, and applied AI engineering roles. [Email me](mailto:divyanshudwivedi1290@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/divyanshu-dwivedi-4963282b9/).
+**Highlights:**
+- Multi-agent CrewAI pipeline for brand-aligned, policy-compliant posts
+- Real-time SSE streaming with a custom Safari polyfill
+- AES-based Fernet-encrypted key vault for safe multi-tenant use
+- Auto-recovery from rate-limit/API failures via retry logic
+- **ET Hackathon 2026 — Top 100 nationwide**
+
+[![Live](https://img.shields.io/badge/🚀_Live_Demo-000?style=flat-square)](https://draftly-ai.vercel.app)
+
+</td>
+<td width="50%">
+
+### 🧩 FormPilot — AI Form Autofiller
+`Chrome Extension` `Manifest V3` `FastAPI` `SQLite`
+
+Privacy-first Chrome extension that kills repetitive form-filling across placement, hackathon, and college applications — resumes parsed once, stored entirely on-device.
+
+**Highlights:**
+- Heuristic-first cascade resolving 85% of fields locally in <5ms
+- 7 fallback DOM strategies (ARIA labels, proximity walk, spatial matching)
+- Rebuilt into a 3-phase interactive autofill after early LLM hallucinations
+- Token cost cut from 12K+ → under 10K across 5+ form fills
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github)](https://github.com/divyanshu12-fullstack)
+
+</td>
+</tr>
+<tr>
+<td colspan="2">
+
+### 📊 RepoLens — GitHub Repository Analyzer
+`Next.js` `React` `Node.js` `Google Gemini API`
+
+Full-stack GitHub repo evaluator combining a deterministic scoring engine (4 independent analyzers: README, commit discipline, tech stack, architecture) with Gemini-powered improvement roadmaps — explainable 0–100 hiring-confidence scores, not a black box.
+
+**Highlights:**
+- Resilient GitHub API client with exponential backoff + rate-limit tracking
+- Risk-flag detection and traceable, threshold-based reasoning
+- Parallel API orchestration for faster scans
+- JSON export for reports
+
+[![Live](https://img.shields.io/badge/🚀_Live_Demo-000?style=flat-square)](https://github.com/divyanshu12-fullstack)
+
+</td>
+</tr>
+</table>
+
+---
+
+## `> history | grep experience`
+
+```
+[DekNek3D]   Full Stack Developer Intern         Dec 2025 – Mar 2026
+             → Built 2 client-facing full-stack apps on MERN (Mongo/Express/React/Node)
+             → Shipped a model-preview interface for an AI image-generation product
+             → Audited the production site — fixed UX and conversion bottlenecks
+
+[CertifyO]   Technical Trainer Intern            May 2025 – Jun 2025
+             → Trained 100+ students in JS (ES6+) and modern web APIs
+             → Hands-on projects: interactive apps + REST API integrations
+
+[VIT BHOPAL] Software Dev Core Member            Jan 2025 – May 2026
+Data Science Club
+             → Built the club platform for 500+ active users (React + Node.js)
+             → 40% faster load times via code splitting + lazy loading
+
+[GSSoC]      Open Source Contributor             2024 – 2025
+             → Contributed to open source projects
+             → Bug fixes, feature enhancements, legacy code optimization
+```
+
+---
+
+## `> cat hackathons.log`
+
+```
+🥇  Smart India Hackathon 2025                  — Top 45 Teams nationwide
+🥈  ET Hackathon 2026 (Economic Times)           — Top 100 Teams · built Draftly
+🥉  HCL GUVI AI-Impact Buildathon 2026           — Top 100 Teams nationwide
+                                                     SE-ResNet model detecting AI-generated
+                                                     speech across 6 Indian languages
+🏅  Dawn of Code Hackathon 2025 (MERN Matrix Club) — Top 30 Teams
+                                                     built DataGuardian — full-stack tracker-
+                                                     blocking extension, weighted privacy score
+```
+
+---
+
+## `> cat achievements.log`
+
+<div align="center">
+
+| 🏆 Achievement | 📍 Details |
+|---|---|
+| 📚 **CGPA: 9.03 / 10.00** | VIT Bhopal · CSE · 2023–2027 |
+| 🎖️ **NPTEL — Marketing Analytics** | Elite Badge · 100% · Top 1% |
+| 🎖️ **NPTEL — Introduction to Machine Learning** | Elite Badge · 64% |
+| ☁️ **AWS Certified Cloud Practitioner** | AWS |
+
+</div>
+
+---
+
+## `> neofetch --stats`
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=divyanshu12-fullstack&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=divyanshu12-fullstack&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
+
+</div>
+
+<div align="center">
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=divyanshu12-fullstack&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
+
+</div>
+
+---
+
+## `> cat certifications.txt`
+
+```
+✔  AWS — Certified Cloud Practitioner
+✔  NPTEL — Marketing Analytics              [ Elite Badge · 100% · Top 1% ]
+✔  NPTEL — Introduction to Machine Learning [ Elite Badge · 64%           ]
+✔  Udemy — Complete Full Stack Web Dev Bootcamp
+```
+
+---
+
+## `> ping divyanshu`
+
+<div align="center">
+
+I'm actively looking for **fresher roles** in:
+
+`Full Stack Development` · `MERN / Next.js` · `Backend & APIs`
+
+If you're building something interesting — or have an opportunity — let's talk.
+
+[![Email Me](https://img.shields.io/badge/📬_Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:divyanshudwivedi1290@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/divyanshu-dwivedi-4963282b9/)
+[![Portfolio](https://img.shields.io/badge/See_My_Work-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://www.divyanshu.engineer/)
+
+---
+
+```
+Actively building. Always learning. Ready to ship.
+```
+
+![Snake animation](https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg)
+
+</div>
